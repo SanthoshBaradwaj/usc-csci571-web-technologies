@@ -1,0 +1,342 @@
+.pageBorder {
+    z-index: 100;
+    border-top-style: solid;
+    top: 0;
+    border-top-color: #ad3805;
+    border-top-width: 2px;
+    position: pageBorder;
+}
+
+.bg_color_404 {
+    width: 1519px;
+    height: 1000px;
+    background-color: #262626;
+}
+
+.bg_color {
+    width: 1519px;
+    height: 2800px;
+    background-color: #262626;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 1519px;
+    font-family: Comfortaa;
+}
+
+.firstSection {
+    height: 458px;
+    position: relative;
+    background-image: url("../images/rodeo.jpg");
+    background-repeat: no-repeat;
+    background-position: 0px -455px;
+    background-size: cover;
+    background-attachment: scroll;
+}
+
+.navheader {
+    position: relative;
+    background-color: #141414;
+    height: 97px;
+}
+
+.middle {
+    position: absolute;
+    top: 230px;
+    left: 540px;
+}
+
+.menu1 {
+    color: white;
+    font-size: 27px;
+    left: 500px;
+    position: absolute;
+    top: 32px;
+    text-shadow: 1px 2px orange;
+}
+
+.menu2 {
+    color: white;
+    font-size: 27px;
+    top: 32px;
+    text-shadow: 1px 2px orange;
+    position: absolute;
+    left: 695px;
+}
+
+.menu3 {
+    color: white;
+    font-size: 27px;
+    position: absolute;
+    left: 910px;
+    top: 32px;
+    text-shadow: 1px 2px orange;
+}
+
+h1 {
+    color: orange;
+    font-size: 37px;
+    text-align: center;
+    text-shadow: 1px 1px white;
+    font-weight: bold;
+}
+
+a:link {
+    text-decoration: none;
+}
+
+a:hover {
+    color: orange;
+}
+
+h2 {
+    position: absolute;
+    top: 217px;
+    font-size: 19px;
+    margin: 20px;
+    color: white;
+}
+
+p {
+    position: absolute;
+    top: 250px;
+    font-size: 15.5px;
+    margin: 20px;
+    color: white;
+    line-height: 1.4;
+}
+
+p.fifthSeg {
+    top: 72px;
+    left: 215px;
+    width: 475px;
+    text-align-last: center;
+}
+
+.thirdSection {
+    position: relative;
+    top: 245px;
+    height: 635px;
+    text-align: justify;
+    background-color: #141414;
+}
+
+p.thirdDiv {
+    top: 157px;
+    left: 209px;
+    width: 520px;
+    font-size: 15.5px;
+    line-height: 1.45;
+}
+
+.fourthSection {
+    position: relative;
+    top: 400px;
+    height: 690px;
+    text-align: justify;
+}
+
+.row {
+    position: absolute;
+    top: 15px;
+    left: 228px;
+    height: 259px;
+    width: 1070px;
+}
+
+.cInfo {
+    color: white;
+    position: absolute;
+    text-align: center;
+    width: 200px;
+}
+
+a.cInfo:link {
+    text-decoration: none;
+}
+
+a.cInfo:hover {
+    text-decoration: underline;
+    color: white;
+}
+
+img.rows {
+    position: relative;
+    height: 221px;
+    width: 334px;
+}
+
+h2.fourthSegment {
+    position: absolute;
+    left: 362px;
+    top: 2px;
+    font-size: 26px;
+    margin: 0px;
+    color: white;
+}
+
+p.fourthSegment {
+    top: 60px;
+    left: 362px;
+    margin: 0px;
+    font-size: 15.5px;
+    line-height: 1.5;
+}
+
+.section5 {
+    position: relative;
+    height: 232px;
+    top: 400px;
+    text-align: justify;
+    background-color: #141414;
+}
+
+.contact {
+    position: relative;
+    left: 930px;
+    height: 200px;
+    width: 200px;
+}
+
+.firstSection_404 {
+    height: 458px;
+    position: relative;
+    background-repeat: no-repeat;
+    background-position: 0px -150px;
+    background-image: url("../images/404.jpg");
+    background-color: #eba67ee8;
+    background-blend-mode: overlay;
+    background-size: cover;
+}
+
+.middle_404 {
+    color: #141414;
+    font-size: 40px;
+    text-align: center;
+    font-weight: bold;
+    font-family: sans-serif;
+    text-shadow: none;
+    position: absolute;
+    letter-spacing: .6px;
+    top: 218px;
+    left: 602px;
+}
+
+p.pnf_404 {
+    top: 593px;
+    width: 990px;
+    font-size: 27px;
+    font-weight: bold;
+    text-align: center;
+    font-family: sans-serif;
+    left: 244px;
+    line-height: 1.2;
+    letter-spacing: .6px;
+}
+
+a.menu_404:hover {
+    color: white;
+}
+
+.footer {
+    padding-top: 25px;
+    padding-bottom: 25px;
+    color: white;
+    background-color: black;
+    overflow: hidden;
+    font-size: 14px;
+}
+
+.footer a {
+    text-decoration: none;
+    color: white
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    position: absolute;
+    width: 1520px;
+}
+
+.footer #quote {
+    width: 430px;
+    padding-left: 350px;
+    text-align: center;
+    font-weight: bolder;
+    padding-top: 35px;
+    padding-bottom: 5px;
+    float: left;
+    position: absolute;
+}
+
+.footer #contactInfo {
+    padding-left: 1000px;
+    position: absolute;
+    float: right;
+    text-align: center;
+    font-weight: bolder;
+}
+
+.firstMenuFNF {
+    color: orange;
+    left: 500px;
+    font-size: 29px;
+    text-shadow: 1px 1px white;
+    position: absolute;
+    top: 30px;
+}
+
+.secondMenuFNF {
+    color: orange;
+    font-size: 29px;
+    left: 695px;
+    text-shadow: 1px 1px white;
+    position: absolute;
+    top: 30px;
+}
+
+.thirdMenuFNF {
+    color: orange;
+    font-size: 29px;
+    left: 910px;
+    text-shadow: 1px 1px white;
+    position: absolute;
+    top: 30px;
+}
+
+.secondSection {
+    position: relative;
+    top: 148px;
+    height: 550px;
+}
+
+.cardClass {
+    position: absolute;
+    width: 332px;
+    height: 490px;
+    margin: 5px;
+    border-radius: 5px;
+    background-color: #141414;
+}
+
+img.cardImg {
+    width: 297px;
+    position: absolute;
+    border-radius: 5px;
+    height: 200px;
+    margin: 20px;
+}
+
+img.skyline {
+    position: absolute;
+    top: 154px;
+    left: 754px;
+    width: 515px;
+    height: 290px;
+    margin: 20px;
+}

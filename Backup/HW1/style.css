@@ -1,0 +1,266 @@
+body {
+    margin: 0;
+    border-top: solid orangered;
+    font-family: 'Comfortaa', sans-serif;
+    border-width: 2px;
+    padding: 0;
+    background-color: black;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+.header {
+    margin-top: 0;
+    margin-bottom: 5px;
+    background-color: black;
+}
+
+.nav {
+    position: absolute;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.nav li {
+    display: inline-block;
+    position: relative;
+}
+
+.nav a {
+    display: inline-block;
+    padding: 20px;
+    padding-left: 75px;
+    color: white;
+    text-decoration: none;
+    text-shadow: 1px 1.8px orange;
+    font-family: 'Comfortaa', sans-serif;
+    font-size: 23px;
+}
+
+.nav a:hover {
+    color: orange;
+    text-shadow: 1px 1.8px white;
+}
+
+.topnav {
+    overflow: hidden;
+    background-color: rgb(0, 0, 0);
+    width: 1480px;
+    padding-left: 17px;
+}
+
+.topnav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+.topnav li {
+    text-decoration: none !important;
+    display: inline-block;
+}
+
+.topnav a {
+    text-align: center;
+    padding: 25px 20px 1px 15px;
+    text-decoration: none !important;
+    width: 100px;
+    display: inline-block;
+    text-shadow: 1px 1px #e08617;
+    padding-left: 75px;
+    color: white;
+    text-decoration: none;
+    text-shadow: 1px 1.8px orange;
+    font-family: 'Comfortaa', sans-serif;
+    font-size: 23px;
+}
+
+.topnav a:hover {
+    color: orange;
+}
+
+.containerNav {
+    position: absolute;
+    width: 1280px;
+}
+
+.header {
+    position: relative;
+    background-color: #141414;
+    height: 97px;
+}
+
+.LosAngelesDiv {
+    position: relative;
+    width: 1520px;
+    height: 365px;
+    object-fit: cover;
+    overflow: hidden;
+    margin-top: 100px;
+    padding: 0;
+}
+
+.LosAngelesDiv img {
+    width: 1520px;
+    height: 365px;
+    object-fit: cover;
+    object-position: 50% 85%;
+}
+
+.LosAngelesDiv h2 {
+    position: absolute;
+    width: 100%;
+    top: 130px;
+    text-align: center;
+    font-style: bold;
+    font-size: 37px;
+    color: #f47920;
+    text-shadow: 1px 1.8px white;
+}
+
+#section2 {
+    padding: 180px 225px;
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    column-gap: 30px;
+    background-color: #212529;
+}
+
+#section2 .grid-item {
+    color: #e8e8e8;
+    float: left;
+    justify-self: center;
+    background-color: #12141b;
+    padding: 12px;
+    text-align: left;
+    border-radius: 5px;
+}
+
+#section2 .grid-item img {
+    width: 290px;
+    height: 175px;
+    padding-left: 15px;
+    padding-top: 10px;
+    padding-right: 10px;
+    border-radius: 13px;
+}
+
+#section2 .grid-item h3 {
+    padding-left: 10px;
+    margin-top: 3%;
+    font-weight: bolder;
+}
+
+#section2 .grid-item p {
+    font-size: 16px;
+    padding-left: 10px;
+}
+
+#section3 {
+    background-color: #12141c;
+    padding: 150px 225px;
+    justify-self: center;
+    overflow: hidden;
+}
+
+#section3 .section3Para {
+    width: 520px;
+    float: left;
+    font-size: 17.5px;
+    color: white;
+    text-align: justify;
+    /* font-weight: bold; */
+}
+
+#section3 img {
+    width: 520px;
+    float: right;
+}
+
+#section4 {
+    background-color: #222529;
+    padding: 150px 225px;
+    overflow: hidden;
+}
+
+#section4 .section4TextP1 {
+    float: right;
+    width: 670px;
+    font-size: 16px;
+    color: white;
+    text-align: justify;
+    padding-bottom: 20px;
+}
+
+#section4 .section4TextP2 {
+    float: left;
+    width: 670px;
+    font-size: 16px;
+    color: white;
+    text-align: justify;
+}
+
+#section4 img {
+    width: 370px;
+    height: 230px;
+}
+
+#section4 .section4ImageP1 {
+    float: left;
+}
+
+#section4 .section4ImageP2 {
+    float: right;
+}
+
+#section4 .section4TextP2 h2 {
+    text-align: right;
+}
+
+.footer {
+    padding-top: 25px;
+    padding-bottom: 25px;
+    color: white;
+    background-color: black;
+    overflow: hidden;
+    font-size: 14px;
+}
+
+.footer a {
+    text-decoration: none;
+    color: white
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    position: absolute;
+    width: 1520px;
+}
+
+.footer #quote {
+    width: 430px;
+    padding-left: 350px;
+    padding-top: 35px;
+    padding-bottom: 5px;
+    float: left;
+    text-align: center;
+    font-weight: bolder;
+    position: absolute;
+}
+
+.footer #contactInfo {
+    padding-left: 1000px;
+    position: absolute;
+    float: right;
+    text-align: center;
+    font-weight: bolder;
+}
+
+.PNFDiv {
+    padding-top: 20px;
+}

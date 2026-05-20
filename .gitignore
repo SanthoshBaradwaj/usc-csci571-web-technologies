@@ -1,0 +1,43 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+.npm/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Build outputs
+build/
+dist/
+.next/
+.nuxt/
+
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Archives
+*.zip
+*.rar
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+HW1- Ungraded Git/

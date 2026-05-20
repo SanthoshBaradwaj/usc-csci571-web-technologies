@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>FlaskAppz</title>
+    <link href='https://fonts.googleapis.com/css?family=Comfortaa' rel='stylesheet'>
+    <link rel="stylesheet" href="/static/css/style.css" />
+
+</head>
+
+<body>
+    <div class="div1">
+        <h2 style="color: rgb(88, 9, 9)">Blood Pressure Predictor</h2>
+        <p style="color: darkred;">Fill out form to get the Blood Pressure estimate!</p>
+        <div class="div1">
+            <form name="myForm" method='POST' class="form-group">
+                <label for="age"><span class="boldy">Age</span><span class="star">*</span></label> &nbsp; &nbsp;
+                <input type="number" class="inputField" step="1" id="age" name="age" pattern="[0-9]{1,2}" title="Please enter a number" placeholder="Enter age in years" required="True" oninvalid="this.setCustomValidity('Please enter a number')" oninput="setCustomValidity('')"><br>
+                <br>
+                <label for="weight"><span class="boldy"> Weight</span><span class="star">*</span></label></td>
+                <input type="number" step='1' id="weight" name="weight" required=True pattern="[0-9]{1,3}" title='Please enter a number' placeholder="Enter weight in kg" oninvalid="this.setCustomValidity('Please enter a number')" oninput="setCustomValidity('')"><br>
+                <br/>
+                <input type="submit" value="Calculate" class="calcButton">
+
+            </form>
+            <p style="font-weight: bold; font-size: 18px; color: black;">{{data}}</p>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,76 @@
+h1 {
+    border: 2px #eee solid;
+    color: #780f08;
+    text-align: center;
+    padding: 20px;
+}
+
+p {
+    color: #780f08;
+    text-align: center;
+    font-weight: bold;
+    font-size: 19px;
+}
+
+.div1 {
+    text-align: center;
+}
+
+.star {
+    font-size: x-large;
+    color: red
+}
+
+.boldy {
+    font-size: 19px;
+    font-weight: bolder;
+}
+
+table,
+th,
+td {
+    border-collapse: collapse;
+}
+
+table.center {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.calcButton {
+    color: white;
+    background-color: #476097;
+    border: none;
+    padding: 8px 8px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.form {
+    margin: 0 auto;
+    width: 250px;
+}
+
+.inputField {
+    border-style: 13px groove black;
+}
+
+input {
+    border: 1px solid grey;
+    font-size: 1rem;
+    margin: 10px;
+    min-width: 125px;
+    transition: border-color 0.5s ease-out;
+}
+
+input:optional {
+    border-color: gray;
+}
+
+input:required:valid {
+    border-color: green;
+}
